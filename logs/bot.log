@@ -37309,3 +37309,8 @@
 [2026-11-29 03:20:36 UTC]    Loss streak:0 (circuit breaker at 5)
 [2026-11-29 03:20:36 UTC] ⏸ Low liquidity hour (3:00 UTC) — skipping bet
 [2026-11-29 03:20:36 UTC] ==================================================
+[2026-11-29 12:17:40 UTC] ==================================================
+[2026-11-29 12:17:40 UTC] Bot v4 | 2026-11-29 12:17 UTC | paper=True | bet=$5.0
+[2026-11-29 12:17:40 UTC] ⏱ Execution drift: 160s past 5-min mark (target <90s, ideal <30s)
+[2026-11-29 12:17:40 UTC] ⏭ Skipping run — 160s drift is too late for this candle (max 150s)
+[2026-11-29 12:17:40 UTC] ==================================================
