@@ -13358,5 +13358,15 @@
     "price_now": 46591.4,
     "change": 3948.9,
     "pnl": -5.0
+  },
+  {
+    "time": "2026-12-06T21:30:29.157352+00:00",
+    "signal": "UP",
+    "actual": "UP",
+    "correct": true,
+    "price_then": 46591.4,
+    "price_now": 47085.2,
+    "change": 493.8,
+    "pnl": 4.5
   }
 ]
