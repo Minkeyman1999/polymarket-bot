@@ -37633,3 +37633,26 @@
 [2026-12-09 11:46:42 UTC] Strategy 'previous_candle' → DOWN
 [2026-12-09 11:46:42 UTC] 📝 [PAPER TRADE] $5.0 → DOWN at Chainlink $48,531.20
 [2026-12-09 11:46:42 UTC] ==================================================
+[2026-12-10 01:47:09 UTC] ==================================================
+[2026-12-10 01:47:09 UTC] Bot v4 | 2026-12-10 01:47 UTC | paper=True | bet=$5.0
+[2026-12-10 01:47:09 UTC] ⏱ Execution drift: 129s past 5-min mark (target <90s, ideal <30s)
+[2026-12-10 01:47:09 UTC] Fetching data (parallel)...
+[2026-12-10 01:47:09 UTC] Candles: trying Chainlink...
+[2026-12-10 01:47:10 UTC] Chainlink failed, trying Kraken...
+[2026-12-10 01:47:10 UTC] Kraken price fallback: $48,988.30
+[2026-12-10 01:47:10 UTC] Kraken candles: 100 | $48,988.30
+[2026-12-10 01:47:10 UTC] ──────────────────────────────────────────────────
+[2026-12-10 01:47:10 UTC] OUTCOME ❌  Signal: DOWN | Actual: UP
+[2026-12-10 01:47:10 UTC] Price:  $48,531.20 → $48,988.30 (+$457.10)
+[2026-12-10 01:47:10 UTC] P&L this trade: $-5.00
+[2026-12-10 01:47:10 UTC] ──────────────────────────────────────────────────
+[2026-12-10 01:47:10 UTC] 📊 PERFORMANCE SUMMARY
+[2026-12-10 01:47:10 UTC]    Trades:     1342 (556W / 786L)
+[2026-12-10 01:47:10 UTC]    Win rate:   41.4% (❌ below 52.6% break-even)
+[2026-12-10 01:47:10 UTC]    Total P&L:  $-1428.00
+[2026-12-10 01:47:10 UTC]    Best trade: $+4.50
+[2026-12-10 01:47:10 UTC]    Worst:      $-5.00
+[2026-12-10 01:47:10 UTC]    Loss streak:1 (circuit breaker at 5)
+[2026-12-10 01:47:10 UTC] Strategy 'previous_candle' → DOWN
+[2026-12-10 01:47:10 UTC] 📝 [PAPER TRADE] $5.0 → DOWN at Chainlink $48,988.30
+[2026-12-10 01:47:10 UTC] ==================================================
