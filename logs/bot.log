@@ -38416,3 +38416,8 @@
 [2026-12-24 00:53:14 UTC] ⏱ Execution drift: 194s past 5-min mark (target <90s, ideal <30s)
 [2026-12-24 00:53:14 UTC] ⏭ Skipping run — 194s drift is too late for this candle (max 150s)
 [2026-12-24 00:53:14 UTC] ==================================================
+[2026-12-24 07:02:33 UTC] ==================================================
+[2026-12-24 07:02:33 UTC] Bot v4 | 2026-12-24 07:02 UTC | paper=True | bet=$5.0
+[2026-12-24 07:02:33 UTC] ⏱ Execution drift: 153s past 5-min mark (target <90s, ideal <30s)
+[2026-12-24 07:02:33 UTC] ⏭ Skipping run — 153s drift is too late for this candle (max 150s)
+[2026-12-24 07:02:33 UTC] ==================================================
