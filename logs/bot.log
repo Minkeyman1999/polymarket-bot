@@ -38781,3 +38781,32 @@
 [2026-12-30 05:58:00 UTC] ⏱ Execution drift: 180s past 5-min mark (target <90s, ideal <30s)
 [2026-12-30 05:58:00 UTC] ⏭ Skipping run — 180s drift is too late for this candle (max 150s)
 [2026-12-30 05:58:00 UTC] ==================================================
+[2026-12-30 14:01:11 UTC] ==================================================
+[2026-12-30 14:01:11 UTC] Bot v4 | 2026-12-30 14:01 UTC | paper=True | bet=$5.0
+[2026-12-30 14:01:11 UTC] ⏱ Execution drift: 71s past 5-min mark (target <90s, ideal <30s)
+[2026-12-30 14:01:11 UTC] Fetching data (parallel)...
+[2026-12-30 14:01:11 UTC] Candles: trying Chainlink...
+[2026-12-30 14:01:11 UTC] Retry 1/3 (410 Client Error: Gone for url: https://clob.polymarket.com/prices-history?market=BTC-USD&interval=1m&fidelity=560)
+[2026-12-30 14:01:11 UTC] Retry 1/3 (410 Client Error: Gone for url: https://clob.polymarket.com/prices-history?market=BTC-USD&interval=1m&fidelity=60)
+[2026-12-30 14:01:13 UTC] Retry 2/3 (410 Client Error: Gone for url: https://clob.polymarket.com/prices-history?market=BTC-USD&interval=1m&fidelity=560)
+[2026-12-30 14:01:13 UTC] Retry 2/3 (410 Client Error: Gone for url: https://clob.polymarket.com/prices-history?market=BTC-USD&interval=1m&fidelity=60)
+[2026-12-30 14:01:17 UTC] Failed after 3 attempts: 410 Client Error: Gone for url: https://clob.polymarket.com/prices-history?market=BTC-USD&interval=1m&fidelity=560
+[2026-12-30 14:01:17 UTC] Chainlink failed, trying Kraken...
+[2026-12-30 14:01:17 UTC] Failed after 3 attempts: 410 Client Error: Gone for url: https://clob.polymarket.com/prices-history?market=BTC-USD&interval=1m&fidelity=60
+[2026-12-30 14:01:17 UTC] Kraken candles: 100 | $48,749.40
+[2026-12-30 14:01:17 UTC] Kraken price fallback: $48,749.40
+[2026-12-30 14:01:17 UTC] ──────────────────────────────────────────────────
+[2026-12-30 14:01:17 UTC] OUTCOME ❌  Signal: DOWN | Actual: UP
+[2026-12-30 14:01:17 UTC] Price:  $48,016.10 → $48,749.40 (+$733.30)
+[2026-12-30 14:01:17 UTC] P&L this trade: $-5.00
+[2026-12-30 14:01:17 UTC] ──────────────────────────────────────────────────
+[2026-12-30 14:01:17 UTC] 📊 PERFORMANCE SUMMARY
+[2026-12-30 14:01:17 UTC]    Trades:     1376 (575W / 801L)
+[2026-12-30 14:01:17 UTC]    Win rate:   41.8% (❌ below 52.6% break-even)
+[2026-12-30 14:01:17 UTC]    Total P&L:  $-1417.50
+[2026-12-30 14:01:17 UTC]    Best trade: $+4.50
+[2026-12-30 14:01:17 UTC]    Worst:      $-5.00
+[2026-12-30 14:01:17 UTC]    Loss streak:1 (circuit breaker at 5)
+[2026-12-30 14:01:17 UTC] Strategy 'previous_candle' → UP
+[2026-12-30 14:01:17 UTC] 📝 [PAPER TRADE] $5.0 → UP at Chainlink $48,749.40
+[2026-12-30 14:01:17 UTC] ==================================================
