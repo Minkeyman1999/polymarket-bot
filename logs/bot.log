@@ -39004,3 +39004,8 @@
 [2027-01-02 05:42:13 UTC] Strategy 'previous_candle' → DOWN
 [2027-01-02 05:42:13 UTC] 📝 [PAPER TRADE] $5.0 → DOWN at Chainlink $46,811.90
 [2027-01-02 05:42:13 UTC] ==================================================
+[2027-01-02 12:39:51 UTC] ==================================================
+[2027-01-02 12:39:51 UTC] Bot v4 | 2027-01-02 12:39 UTC | paper=True | bet=$5.0
+[2027-01-02 12:39:51 UTC] ⏱ Execution drift: 291s past 5-min mark (target <90s, ideal <30s)
+[2027-01-02 12:39:51 UTC] ⏭ Skipping run — 291s drift is too late for this candle (max 150s)
+[2027-01-02 12:39:51 UTC] ==================================================
